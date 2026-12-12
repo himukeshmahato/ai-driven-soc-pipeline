@@ -170,6 +170,9 @@ soc-pipeline/
 |   |-- alerts.py       Discord / Telegram / Gmail alerts
 |   |-- store.py        SQLite database
 |   |-- config.py       read settings from .env
+|-- django_middleware/  website-side middleware, sends logs to SOC
+|   |-- soc_middleware.py  copy this in your Django app
+|   |-- README.md          how to add middleware in Django
 |-- tests/test_soc.py   tests for this project
 |-- install.sh          install as a service on my machine
 |-- requirements.txt    libraries needed to run
