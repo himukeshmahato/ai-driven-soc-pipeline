@@ -1,0 +1,34 @@
+# Secrets - never upload these
+.env
+.env.*
+!.env.example
+
+# Python junk files
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database files - they have real incident data
+soc.db
+soc.db-journal
+soc.db-wal
+soc.db-shm
+*.db
+
+# Log files
+*.log
+
+
+
+
+
+
+
+
+
+
+
+
+
+
